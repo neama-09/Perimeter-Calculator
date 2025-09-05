@@ -1,0 +1,64 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7fc;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin: 10px 0 5px;
+}
+
+select, input {
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.input-group input {
+
+  display: inline-block;
+  width: 70%;
+}
+
+.input-group select {
+  width: 25%;
+  float: right;
+  margin-top: -42px;
+}
+
+.result-group {
+  margin-top: 20px;
+}
+
+.result-group input {
+  width: 70%;
+  font-weight: bold;
+  background-color: #e9f7ef;
+  border: 1px solid #2ecc71;
+  color: #2c3e50;
+}
